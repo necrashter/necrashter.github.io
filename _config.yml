@@ -107,13 +107,16 @@ analytics:
 author:
   name             : "İlker Işık"
   avatar           : "https://avatars.githubusercontent.com/u/8028600?v=4"
-  bio              : "Doctoral Researcher in AI at Boston University."
+  bio              : "PhD Candidate in Computer Engineering at Boston University."
   location         : "Boston, MA"
   email            : "iilker@bu.edu"
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/necrashter"
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=4Q07NXsAAAAJ&hl=en"
     - label: "Curriculum Vitae"
       icon: "fas fa-fw fa-file-pdf"
       url: "/assets/ilkerCV.pdf"
