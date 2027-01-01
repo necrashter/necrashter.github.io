@@ -1,0 +1,63 @@
+---
+title:  "LLMMS: A Fork of LMMS that AI Agents Can Control"
+date:   2026-12-31 20:20:00 -0500
+permalink: /llmms-announcement
+categories:
+- music
+- programming
+excerpt: "Announcing LLMMS, an unofficial, opinionated fork of LMMS that AI agents and Python scripts can control."
+---
+
+I've been using and contributing to [LMMS](https://lmms.io/), the free and open-source digital audio workstation, for a while now.
+Today I published **[LLMMS](https://github.com/necrashter/LLMMS)** (Large Language Model Music Studio): an unofficial, opinionated fork of LMMS that AI agents and Python scripts can control.
+
+Here's a demo video, where I play around in LLMMS with GLM 5.3 Flash, asking it to create a drum beat and a bassline, and to extend a melody that I recorded.
+The video is [available on YouTube with chapters](https://www.youtube.com/watch?v=Ii_bki_HiEs):
+
+{% include video id="Ii_bki_HiEs" provider="youtube" %}
+
+LLMMS is a separate project and isn't affiliated with or endorsed by the LMMS developers.
+Please report LLMMS bugs on [its own issue tracker](https://github.com/necrashter/LLMMS/issues), not to LMMS.
+
+# What is it?
+
+LLMMS is a digital audio workstation that you can share with an AI agent.
+You work in the usual LMMS window while the agent reads and edits the same open project: it can write notes, arrange patterns, load instruments, adjust effects and the mixer, and render the result.
+You hear and see its changes right away, and it can see yours.
+
+It mainly adds two features to LMMS:
+
+- **A scripting interface**, with a Python library called `pylmms`.
+- **Unique patterns** (experimental), for changing one occurrence of a pattern without affecting the others.
+
+Note that LLMMS doesn't include a language model or connect to one.
+You bring your own agent: any coding agent that can run Python scripts on your computer will do.
+
+Keep in mind that this fork is still in development:
+
+- No releases yet, you need to compile it yourself.
+- Only Linux builds are tested. It also builds on Windows and macOS but not tested.
+
+# Why a fork?
+
+I created a [draft to add scripting support to LMMS](https://github.com/LMMS/lmms/issues/2221#issuecomment-4415666937) long ago and published it in May.
+My initial motivation for this feature was to generate procedural music, and I developed the first draft without AI assistance.
+Later, I shifted my focus to LLM-driven song-editing workflows, which required migrating from an embedded Python approach to IPC (ZeroMQ) so that agents can interact with a running instance, with the option of supporting other languages later, as mentioned in the previous link.
+
+In the [ongoing discussion about AI](https://github.com/LMMS/lmms/issues/8478) in the LMMS community, the prevailing opinion on creative works appears to be anti-AI.
+The opinions on AI-assisted development are split, but still leaning towards anti-AI.
+My stance is different: pro-AI for both development and creative work.
+But it's their project, and many have put years of effort into it, so an AI-first feature doesn't belong there.
+That's why I decided to publish this as a separate fork.
+I hope other like-minded individuals will find this fork so that we can experience musical AI psychosis together!
+
+Since the AI focus is the distinguishing feature of this fork, I decided to go all-in with it, even in the aesthetics department.
+For example, the splash screen and the background artworks are inspired by the Shoggoth LLM meme from 2023, which worked well with the green background of the default LMMS splash screen.
+As you may have guessed, these artworks are also AI-assisted, based on the original CC0 LMMS artworks.
+
+The repository contains an [AI usage disclosure](https://github.com/necrashter/LLMMS#ai-usage-disclosure).
+
+# Links
+
+- [LLMMS on GitHub](https://github.com/necrashter/LLMMS)
+- [Demo video on YouTube](https://www.youtube.com/watch?v=Ii_bki_HiEs)
